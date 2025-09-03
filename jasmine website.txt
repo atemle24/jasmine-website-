@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A&J Cleaning Service - Your Trusted Cleaning Partner</title>
+    <!-- Tailwind CSS CDN for responsive styling -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+          theme: {
+            extend: {
+              colors: {
+                'mint-green': '#A7F0C7',
+                'aqua-blue': '#80DDE3',
+                'bright-yellow': '#FFD700',
+                'soft-peach': '#FBB4AE',
+                'dark-text': '#333333',
+                'light-bg': '#F8F8F8'
+              }
+            },
+            fontFamily: {
+                'sans': ['Helvetica', 'Arial', 'sans-serif'],
+            }
+          }
+        }
+    </script>
+    <!-- Link to your custom stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-light-bg font-sans text-dark-text">
+
+    <!-- Header and Navigation -->
+    <header class="bg-white shadow-lg fixed w-full z-10">
+        <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="#" class="text-2xl font-bold text-dark-text">A&J <span class="text-bright-yellow">Cleaning</span></a>
+            <div class="hidden md:flex items-center space-x-6">
+                <a href="#services" class="text-lg hover:text-aqua-blue transition-colors duration-300">Services</a>
+                <a href="#gallery" class="text-lg hover:text-aqua-blue transition-colors duration-300">Gallery</a>
+                <a href="#quote" class="text-lg hover:text-aqua-blue transition-colors duration-300">Get a Quote</a>
+                <a href="#contact" class="text-lg hover:text-aqua-blue transition-colors duration-300">Contact</a>
+            </div>
+            <!-- Mobile Menu Button -->
+            <button class="md:hidden text-dark-text focus:outline-none">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                </svg>
+            </button>
+        </nav>
+    </header>
+
+    <main class="pt-20">
+        <!-- Hero Section -->
+        <section class="relative text-dark-text text-center py-24 md:py-32 overflow-hidden">
+            <!-- Background Image: Using the user-provided image -->
+            <!-- NOTE: The user requested the attached image 'jas1.jpg' as the backdrop. -->
+            <!-- A more suitable image for a cleaning business might be a clean room. -->
+            <!-- To use a more relevant image, you could replace 'jas1.jpg' with a URL to a picture of a clean room. -->
+            <div class="absolute inset-0 bg-cover bg-center" style="background-image: url('jas1.jpg');"></div>
+            <!-- Overlay to make text readable -->
+            <div class="absolute inset-0 bg-black opacity-40"></div>
+            <!-- Hero Content -->
+            <div class="relative container mx-auto px-6 text-white">
+                <h1 class="text-4xl md:text-6xl font-bold mb-4">Good News, Your Home is About to Sparkle</h1>
+                <p class="text-lg md:text-xl max-w-2xl mx-auto">
+                    We bring a fresh, clean, and happy atmosphere to your space.
+                </p>
+                <a href="#quote" class="mt-8 inline-block bg-bright-yellow text-dark-text font-bold py-3 px-8 rounded-full shadow-lg hover:bg-soft-peach transition-colors duration-300">
+                    Request a Free Quote
+                </a>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services" class="py-20">
+            <div class="container mx-auto px-6">
+                <h2 class="text-3xl md:text-4xl font-bold text-center mb-12">Our Services</h2>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <!-- Service Card 1 -->
+                    <div class="bg-white p-8 rounded-lg shadow-md text-center border-b-4 border-aqua-blue transform hover:-translate-y-2 transition-transform duration-300">
+                        <div class="text-aqua-blue text-5xl mb-4">✨</div>
+                        <h3 class="text-xl font-semibold mb-2">Residential Cleaning</h3>
+                        <p class="text-gray-600">From a single room to your entire home, we provide a deep clean that leaves every surface spotless.</p>
+                    </div>
+                    <!-- Service Card 2 -->
+                    <div class="bg-white p-8 rounded-lg shadow-md text-center border-b-4 border-bright-yellow transform hover:-translate-y-2 transition-transform duration-300">
+                        <div class="text-bright-yellow text-5xl mb-4">🔑</div>
+                        <h3 class="text-xl font-semibold mb-2">Move-In/Move-Out</h3>
+                        <p class="text-gray-600">The perfect solution for making your new home welcoming or your old one ready for the next tenant.</p>
+                    </div>
+                    <!-- Service Card 3 -->
+                    <div class="bg-white p-8 rounded-lg shadow-md text-center border-b-4 border-soft-peach transform hover:-translate-y-2 transition-transform duration-300">
+                        <div class="text-soft-peach text-5xl mb-4">🧹</div>
+                        <h3 class="text-xl font-semibold mb-2">Office & Commercial</h3>
+                        <p class="text-gray-600">A clean workspace is a productive one. We ensure your business is always looking its best.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Photo/Video Gallery Section -->
+        <section id="gallery" class="py-20 bg-mint-green">
+            <div class="container mx-auto px-6">
+                <h2 class="text-3xl md:text-4xl font-bold text-center mb-12">See Our Work</h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <!-- Image 1 -->
+                    <div class="bg-white rounded-lg shadow-lg overflow-hidden">
+                        <img src="https://placehold.co/600x400/80DDE3/ffffff?text=Pristine+Kitchen" alt="Pristine Kitchen" class="w-full h-64 object-cover transform hover:scale-105 transition-transform duration-300">
+                    </div>
+                    <!-- Image 2 -->
+                    <div class="bg-white rounded-lg shadow-lg overflow-hidden">
+                        <img src="https://placehold.co/600x400/FBB4AE/ffffff?text=Sparkling+Bathroom" alt="Sparkling Bathroom" class="w-full h-64 object-cover transform hover:scale-105 transition-transform duration-300">
+                    </div>
+                    <!-- Video Embed -->
+                    <div class="bg-white rounded-lg shadow-lg overflow-hidden">
+                        <!-- Replace this with a link to your own promotional video -->
+                        <iframe class="w-full h-64" src="https://www.youtube.com/embed/dQw4w9WgXcQ" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                    </div>
+                    <!-- Image 3 -->
+                    <div class="bg-white rounded-lg shadow-lg overflow-hidden">
+                        <img src="https://placehold.co/600x400/FFD700/ffffff?text=Dust-Free+Living+Room" alt="Dust-Free Living Room" class="w-full h-64 object-cover transform hover:scale-105 transition-transform duration-300">
+                    </div>
+                    <!-- Image 4 -->
+                    <div class="bg-white rounded-lg shadow-lg overflow-hidden">
+                        <img src="https://placehold.co/600x400/A7F0C7/ffffff?text=Shiny+Floors" alt="Shiny Floors" class="w-full h-64 object-cover transform hover:scale-105 transition-transform duration-300">
+                    </div>
+                    <!-- Image 5 -->
+                    <div class="bg-white rounded-lg shadow-lg overflow-hidden">
+                        <img src="https://placehold.co/600x400/80DDE3/ffffff?text=Fresh+Bedrooms" alt="Fresh Bedrooms" class="w-full h-64 object-cover transform hover:scale-105 transition-transform duration-300">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Quote Request Form Section -->
+        <section id="quote" class="bg-aqua-blue text-white py-20">
+            <div class="container mx-auto px-6 max-w-2xl">
+                <h2 class="text-3xl md:text-4xl font-bold text-center mb-12">Get a Free Quote</h2>
+                <form action="submit_quote.php" method="POST" class="bg-white text-dark-text p-8 md:p-12 rounded-lg shadow-lg">
+                    <div class="mb-6">
+                        <label for="name" class="block text-sm font-bold mb-2">Name</label>
+                        <input type="text" id="name" name="name" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-bright-yellow" required>
+                    </div>
+                    <div class="mb-6">
+                        <label for="email" class="block text-sm font-bold mb-2">Email</label>
+                        <input type="email" id="email" name="email" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-bright-yellow" required>
+                    </div>
+                    <div class="mb-6">
+                        <label for="phone" class="block text-sm font-bold mb-2">Phone Number</label>
+                        <input type="tel" id="phone" name="phone" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-bright-yellow" required>
+                    </div>
+                    <div class="mb-6">
+                        <label for="message" class="block text-sm font-bold mb-2">Details about your cleaning needs</label>
+                        <textarea id="message" name="message" rows="5" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-bright-yellow" required></textarea>
+                    </div>
+                    <button type="submit" class="w-full bg-soft-peach text-white font-bold py-3 px-4 rounded-full shadow-md hover:bg-red-400 transition-colors duration-300">
+                        Request a Quote
+                    </button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer and Contact Information -->
+    <footer id="contact" class="bg-dark-text text-white py-8">
+        <div class="container mx-auto px-6 text-center">
+            <h3 class="text-xl font-semibold mb-2">Contact Us</h3>
+            <p class="mb-1">Phone: <a href="tel:+60226215991" class="hover:underline">602-262-1599</a></p>
+            <p class="mb-4">Email: <a href="mailto:goodnewsajcleaningservices@gmail.com" class="hover:underline">goodnewsajcleaningservices@gmail.com</a></p>
+            <p class="text-sm text-gray-400">&copy; 2024 A&J Cleaning Service. All rights reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
